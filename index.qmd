@@ -111,7 +111,7 @@ En la regresión lineal simple se estudia la relación entre dos variables cuant
 Ejemplo en Administración Pública:
 
 | Variable | Descripción | Función |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Horas de capacitación por funcionario | Promedio de horas de formación recibidas | Independiente (X) |
 | Trámites mensuales por funcionario | Promedio de trámites gestionados | Dependiente (Y) |
 
@@ -516,7 +516,7 @@ La distancia de Cook resume cuánto cambiarían los valores ajustados al retirar
 # ,Resumen de los supuestos y diagnósticos
 
 | Supuesto o condición | Herramienta de diagnóstico | Qué se busca |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Linealidad | Dispersión y residuos vs. ajustados | Ausencia de curvatura sistemática |
 | Exogeneidad | Diseño y conocimiento del contexto | Ausencia de relación sistemática entre X y factores del error |
 | Independencia | Diseño, secuencia temporal y DW cuando aplica | Ausencia de dependencia de los errores |
@@ -739,7 +739,7 @@ La línea $4/n$ es una regla orientativa para identificar observaciones que mere
 # .¿Qué hacer cuando no se cumplen los supuestos?
 
 | Problema detectado | Alternativas de análisis |
-|------------------------------------|------------------------------------|
+|----|----|
 | Relación no lineal | Transformaciones justificadas, términos polinómicos o modelos no lineales |
 | Heterocedasticidad | Errores estándar robustos, transformación de la respuesta o modelación de la varianza |
 | Dependencia temporal | Modelos de series de tiempo o errores que consideren autocorrelación |
